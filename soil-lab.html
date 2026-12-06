@@ -1,0 +1,407 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SOILVERSE | AI Soil Intelligence</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #100e0d;
+    color: #fff4e9;
+    font-family: 'DM Sans', sans-serif;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 7%;
+    border-bottom: 1px solid #30231c;
+}
+
+.logo {
+    font-family: 'Space Grotesk';
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #ff8736;
+}
+
+.nav-tag {
+    color: #d5a27e;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.hero {
+    padding: 75px 7% 35px;
+}
+
+.tag {
+    color: #ff8736;
+    letter-spacing: 3px;
+    font-size: 11px;
+    margin-bottom: 22px;
+}
+
+h1 {
+    font-family: 'Space Grotesk';
+    font-size: clamp(42px, 6vw, 76px);
+    line-height: 1.05;
+    max-width: 750px;
+}
+
+h1 span {
+    color: #ff8736;
+}
+
+.hero p {
+    color: #a99a90;
+    margin-top: 20px;
+    line-height: 1.8;
+    max-width: 550px;
+}
+
+.container {
+    padding: 35px 7% 80px;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 25px;
+}
+
+.panel {
+    background: #1a1613;
+    border: 1px solid #39281e;
+    border-radius: 18px;
+    padding: 32px;
+}
+
+.panel h2 {
+    font-family: 'Space Grotesk';
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #9e8d80;
+    font-size: 13px;
+    margin-bottom: 35px;
+}
+
+.field {
+    margin-bottom: 30px;
+}
+
+.field-top {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.field-top label {
+    font-weight: 600;
+}
+
+.value {
+    color: #ff963e;
+    font-weight: 700;
+}
+
+input[type=range] {
+    width: 100%;
+    accent-color: #ff8736;
+    cursor: pointer;
+}
+
+.total {
+    display: flex;
+    justify-content: space-between;
+    padding: 18px;
+    background: #251b15;
+    border-radius: 10px;
+    margin: 25px 0;
+    color: #d5b49e;
+}
+
+.total strong {
+    color: #ff963e;
+}
+
+button {
+    width: 100%;
+    padding: 18px;
+    background: linear-gradient(100deg, #ff8736, #ff572e);
+    border: none;
+    border-radius: 9px;
+    color: #1b100a;
+    font-weight: 800;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 30px #ff873655;
+}
+
+.result {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.result-label {
+    color: #ff963e;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.result h2 {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.result p {
+    color: #a99a90;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.result-icon {
+    font-size: 65px;
+    margin: 35px 0;
+}
+
+.status {
+    border-top: 1px solid #39281e;
+    padding-top: 20px;
+    color: #a99a90;
+    font-size: 12px;
+}
+
+.status span {
+    color: #ff963e;
+}
+
+footer {
+    text-align: center;
+    border-top: 1px solid #30231c;
+    padding: 30px;
+    color: #776b63;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+@media(max-width: 750px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        padding: 20px 5%;
+    }
+
+    .hero {
+        padding: 55px 5% 25px;
+    }
+
+    .container {
+        padding: 25px 5% 55px;
+    }
+
+    .panel {
+        padding: 24px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">SOIL<span>VERSE.</span></div>
+    <div class="nav-tag">AI • AGRITECH • INTELLIGENCE</div>
+</nav>
+
+<section class="hero">
+    <div class="tag">ARTIFICIAL INTELLIGENCE / 01</div>
+
+    <h1>
+        Understand Your Soil.<br>
+        <span>Grow Smarter.</span>
+    </h1>
+
+    <p>
+        Discover the hidden composition of your soil with
+        intelligent machine learning. Make better decisions
+        for a smarter agricultural future.
+    </p>
+</section>
+
+<main class="container">
+
+    <section class="panel">
+
+        <h2>Soil Composition</h2>
+
+        <p class="subtitle">
+            Adjust the mineral composition of your soil.
+        </p>
+
+        <div class="field">
+            <div class="field-top">
+                <label>Sand</label>
+                <span class="value" id="sandValue">40%</span>
+            </div>
+            <input type="range" id="sand"
+                   min="0" max="100" value="40">
+        </div>
+
+        <div class="field">
+            <div class="field-top">
+                <label>Silt</label>
+                <span class="value" id="siltValue">30%</span>
+            </div>
+            <input type="range" id="silt"
+                   min="0" max="100" value="30">
+        </div>
+
+        <div class="field">
+            <div class="field-top">
+                <label>Clay</label>
+                <span class="value" id="clayValue">30%</span>
+            </div>
+            <input type="range" id="clay"
+                   min="0" max="100" value="30">
+        </div>
+
+        <div class="total">
+            <span>Total Composition</span>
+            <strong id="total">100%</strong>
+        </div>
+
+        <button onclick="predictSoil()">
+            DISCOVER SOIL TYPE →
+        </button>
+
+    </section>
+
+    <section class="panel result">
+
+        <div>
+            <div class="result-label">
+                INTELLIGENCE / 02
+            </div>
+
+            <h2 id="resultTitle">Your Soil Story</h2>
+
+            <div class="result-icon">🌱</div>
+
+            <p id="resultText">
+                Every soil has a story.
+                Enter your soil composition and discover
+                its characteristics through our AI interface.
+            </p>
+        </div>
+
+        <div class="status">
+            SYSTEM STATUS:
+            <span id="status">READY FOR ANALYSIS</span>
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    SOILVERSE © 2026 — POWERING SMARTER FARMING
+</footer>
+
+<script>
+
+const fields = ['sand', 'silt', 'clay'];
+
+fields.forEach(field => {
+    document.getElementById(field).addEventListener('input', () => {
+        document.getElementById(field + 'Value').textContent =
+            document.getElementById(field).value + '%';
+
+        updateTotal();
+    });
+});
+
+function updateTotal() {
+    let total = fields.reduce((sum, field) => {
+        return sum + Number(document.getElementById(field).value);
+    }, 0);
+
+    document.getElementById('total').textContent = total + '%';
+}
+
+async function predictSoil() {
+    const sand = Number(document.getElementById('sand').value);
+    const silt = Number(document.getElementById('silt').value);
+    const clay = Number(document.getElementById('clay').value);
+
+    const title = document.getElementById('resultTitle');
+    const text = document.getElementById('resultText');
+    const status = document.getElementById('status');
+
+    if (Math.abs(sand + silt + clay - 100) > 1) {
+        title.textContent = "Invalid Composition";
+        text.textContent = "Values must add up to approximately 100%.";
+        status.textContent = "CHECK INPUT";
+        return;
+    }
+
+    title.textContent = "Analyzing...";
+    text.textContent = "Our machine learning model is analyzing your soil.";
+    status.textContent = "PROCESSING";
+
+    try {
+        const response = await fetch('/predict', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({ sand, silt, clay })
+        });
+
+        const data = await response.json();
+
+        if (!response.ok) {
+            throw new Error(data.error || "Prediction failed");
+        }
+
+        title.textContent = data.prediction;
+        text.textContent =
+            "Your soil has been classified successfully using our trained Machine Learning model.";
+
+        status.textContent = "PREDICTION COMPLETE";
+
+    } catch (error) {
+        title.textContent = "Something went wrong";
+        text.textContent = error.message;
+        status.textContent = "ERROR";
+    }
+}
+
+</script>
+
+</body>
+</html>
